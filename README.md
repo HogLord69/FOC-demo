@@ -1,19 +1,19 @@
-<img src="foc_icon.png" width="96" align="right" alt="FOC icon">
+<img src="foc_icon.png" width="96" align="right" alt="Fallout: Redwell icon">
 
-# FOC demo
+# Fallout: Redwell demo
 
-FOC is a Fallout 2 mod set in West Texas. This demo covers its first two places:
+Fallout: Redwell is a Fallout 2 mod set in West Texas. This demo covers its first two places:
 
 - **Redwell**, the colony you arrive in, and the ruins down the road.
 - **Clairemont**, the first town you're sent to.
 
 The demo ends once you're back at Redwell from Clairemont. A box tells you so, and you can keep playing both places after that.
 
-Fallout 2's own movies are not in this build. FOC's intro plays when you start a new game; Esc skips it.
+Fallout 2's own movies are not in this build. The mod's own intro plays when you start a new game; Esc skips it.
 
 ## Download and play
 
-1. Download **FOC-Demo-2026-12-16.zip** from [demo 0.8](../../releases/tag/v0.8-demo) (about 900 MB).
+1. Download **Fallout-Redwell-Demo-2026-12-16.zip** from [demo 0.8](../../releases/tag/v0.8-demo) (about 900 MB).
 2. Unzip the whole folder anywhere. It doesn't need installing.
 3. Run **Create Desktop Shortcut.bat** once for a desktop shortcut, or start **PLAY FOC.bat** (or `fallout2-ce.exe`) in the folder.
 4. Start a new game. Saves from the earlier demos are not meant for this one.
@@ -39,7 +39,7 @@ If it crashes it writes `crash.log` in its folder. Please send that along with w
 
 ## What's in the download
 
-A complete Fallout 2 folder with the Restoration Project (RPU 2.4.33) and FOC on top, run by FOC's build of the Fallout 2 Community Edition fork. This repository holds only this page, the icon and the shortcut maker; the game itself is the release download.
+A complete Fallout 2 folder with the Restoration Project (RPU 2.4.33) and Fallout: Redwell on top, run by the mod's own build of the Fallout 2 Community Edition fork. This repository holds only this page, the icon and the shortcut maker; the game itself is the release download.
 
 The earlier demos are still on the [releases page](../../releases): 0.7, 0.5 (the first Community Edition build) and 0.4 (sfall and the Hi-Res Patch). They cover the same two places.
 
