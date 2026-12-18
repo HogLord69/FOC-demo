@@ -41,6 +41,4 @@ If it crashes it writes `crash.log` in its folder. Please send that along with w
 
 A complete Fallout 2 folder with the Restoration Project (RPU 2.4.33) and Fallout: Redwell on top, run by the mod's own build of the Fallout 2 Community Edition fork. This repository holds only this page, the icon and the shortcut maker; the game itself is the release download.
 
-The earlier demos are still on the [releases page](../../releases): 0.7, 0.5 (the first Community Edition build) and 0.4 (sfall and the Hi-Res Patch). They cover the same two places.
-
 This is a test build, and it isn't finished.
